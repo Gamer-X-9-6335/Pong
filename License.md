@@ -1,4 +1,4 @@
-Required Notice: Copyright (c) 2026 Vladislav Shingarev
+Required Notice: Copyright &copy; 2026 Vladislav Shingarev
 
 # PolyForm Strict License 1.0.0
 
